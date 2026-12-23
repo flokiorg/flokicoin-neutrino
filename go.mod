@@ -1,10 +1,10 @@
 module github.com/flokiorg/flokicoin-neutrino
 
-go 1.26.8
+go 1.26.12
 
 require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
-	github.com/flokiorg/go-flokicoin v0.26.4-rc.1
+	github.com/flokiorg/go-flokicoin v0.26.4
 	github.com/flokiorg/walletd v0.2.3
 	github.com/lightningnetwork/lnd/fn/v2 v2.0.8
 	github.com/lightningnetwork/lnd/queue v1.1.1
