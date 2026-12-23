@@ -1,11 +1,15 @@
 # Changelog
 
-## [0.17.3-rc.1]
+## [0.17.3]
 
 ### Changed
 
-- Updates `go-flokicoin` to v0.26.4-rc.1 and `walletd` to v0.2.3, taking the
+- Updates `go-flokicoin` to v0.26.4 and `walletd` to v0.2.3, taking the
   latest Flokicoin libraries. (#10)
+
+### Fixed
+
+- Builds with Go 1.26.12, which closes the reachable vulnerabilities in Go 1.26.8.
 
 ## [0.17.2]
 
