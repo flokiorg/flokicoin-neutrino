@@ -9,7 +9,7 @@
 
 ### Fixed
 
-- Builds with Go 1.26.12, which closes the reachable vulnerabilities in Go 1.26.8.
+- Builds with Go 1.26.12, which closes the reachable vulnerabilities in Go 1.26.8. (#11)
 
 ## [0.17.2]
 
