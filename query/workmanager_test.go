@@ -910,6 +910,9 @@ func TestWorkManagerProgressTimeoutFailuresDontReset(t *testing.T) {
 		queries = append(queries, &Request{})
 	}
 
+	// Taken before the query: its idle timer starts inside Query, so a later
+	// start would measure less than the timer ran.
+	start := time.Now()
 	errChan := wm.Query(
 		queries, Timeout(time.Hour), NoRetryMax(),
 		ProgressTimeout(progressTimeout),
@@ -938,7 +941,6 @@ func TestWorkManagerProgressTimeoutFailuresDontReset(t *testing.T) {
 	}()
 	defer close(stop)
 
-	start := time.Now()
 	select {
 	case err := <-errChan:
 		require.ErrorIs(t, err, ErrQueryTimeout)
