@@ -52,9 +52,9 @@ var (
 	// identify ourselves to other flokicoin peers.
 	//
 	// This library has no main package, so there is no build-time injection
-	// available to keep it current. It must match the topmost CHANGELOG.md
-	// heading, and TestUserAgentVersionMatchesChangelog enforces that.
-	UserAgentVersion = "0.17.3"
+	// available to keep it current. It must match the topmost version in
+	// CHANGELOG.md, and TestUserAgentVersionMatchesChangelog enforces that.
+	UserAgentVersion = "0.17.4"
 
 	// Services describes the services that are supported by the server.
 	Services = wire.SFNodeWitness | wire.SFNodeCF
