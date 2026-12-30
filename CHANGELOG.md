@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.17.4]
+
+### Fixed
+
+- A light wallet with no saved peers finds its first node through the start
+  addresses again: takes `go-flokicoin` v0.26.5, which asks them by their plain
+  name and adds `seed.flokicoin.org`.
+
 ## [0.17.3]
 
 ### Changed

@@ -6,7 +6,9 @@ import (
 	"testing"
 )
 
-var changelogHeading = regexp.MustCompile(`(?m)^## \[([^\]]+)\]`)
+// changelogHeading matches a version's heading. It passes over Unreleased, which
+// may stand on top between two releases.
+var changelogHeading = regexp.MustCompile(`(?m)^## \[(\d[^\]]*)\]`)
 
 // TestUserAgentVersionMatchesChangelog keeps UserAgentVersion honest.
 //
@@ -27,7 +29,7 @@ func TestUserAgentVersionMatchesChangelog(t *testing.T) {
 	}
 
 	if got, want := UserAgentVersion, string(m[1]); got != want {
-		t.Errorf("UserAgentVersion = %q, but the topmost CHANGELOG.md heading "+
+		t.Errorf("UserAgentVersion = %q, but the topmost version in CHANGELOG.md "+
 			"is %q; update UserAgentVersion in neutrino.go to match", got, want)
 	}
 }
